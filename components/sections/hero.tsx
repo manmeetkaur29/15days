@@ -63,6 +63,10 @@ export default function Hero() {
                 <span className="text-lg sm:text-xl">💰</span>
                 <span className="font-semibold">₹599</span>
               </div>
+              <div className="flex items-center gap-3">
+                <span className="text-xl">🥗</span>
+                <span>Daily Diet Plans</span>
+              </div>
             </div>
 
             {/* CTA Button */}
